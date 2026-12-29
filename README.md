@@ -72,6 +72,10 @@ and v splits the window. Inside Forge, Space gg opens LazyGit, Space ac opens
 Codex and Space aa selects an agent. Visual Space Y copies via OSC 52 where
 the terminal allows it.
 
+In Insert mode, type `jk` or `kj` within 300 ms to return to Normal mode.
+To insert either pair literally, pause longer than 300 ms between keys.
+The 300 ms mapping timeout (`timeoutlen`) also applies to other key sequences.
+
 For an optional shell session use `. "$HOME/forge/shell.sh"`. Try the Git
 fragment with `git -c include.path="$HOME/forge/.gitconfig" st`.
 Source `. "$HOME/forge/env"` only in a dedicated toolchain shell.

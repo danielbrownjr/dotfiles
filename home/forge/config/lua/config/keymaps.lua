@@ -6,3 +6,7 @@ vim.keymap.set("v", "<leader>Y", function()
   local lines = vim.fn.getregion(vim.fn.getpos("v"), vim.fn.getpos("."), { type = vim.fn.mode() })
   require("vim.ui.clipboard.osc52").copy("+")(lines)
 end, { desc = "Copy via OSC 52" })
+vim.keymap.set("i", "jk", "<esc>", { desc = "Exit insert mode" })
+vim.keymap.set("i", "kj", "<esc>", { desc = "Exit insert mode" })
+
+vim.opt.timeoutlen = 300
