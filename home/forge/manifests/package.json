@@ -1,0 +1,14 @@
+{
+  "name": "forge-language-tools",
+  "private": true,
+  "dependencies": {
+    "bash-language-server": "5.8.1",
+    "dockerfile-language-server-nodejs": "0.15.0",
+    "prettier": "3.10.3",
+    "pyright": "1.1.414",
+    "typescript-language-server": "6.1.0",
+    "typescript": "6.0.3",
+    "vscode-langservers-extracted": "4.10.0",
+    "yaml-language-server": "2.0.0"
+  }
+}

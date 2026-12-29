@@ -1,0 +1,16 @@
+darwin-amd64 sha256:3762e9267659514fd361f3bed754be47ac28b416c4fa83098c88ff2a286eee79 https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-macos-x86_64.tar.gz
+darwin-amd64 sha256:453ba0fee336703215130066b346b12912b15146bedb9fe16d72dbc02b2bdc10 https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-macos-x64.gz
+darwin-amd64 sha256:584e8ea7a28ae61bd74d550c23883026b6febf7c0def35588a0ff62128875272 https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-x64.tar.gz
+darwin-amd64 sha256:5e195932481573e33ff329a081bf115d0f6aa551d81375810e6a23dcdedf6fb4 https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-apple-darwin.tar.gz
+darwin-arm64 sha256:4a03725c823daa642e533db3a50b8d76b11149626ec39b0bcc1ad4b356704f5b https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-apple-darwin.tar.gz
+darwin-arm64 sha256:81bf1414c73c7256cf30bf4c82a9f962b1aee49fa610ff540c5459d02fffba28 https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-macos-arm64.gz
+darwin-arm64 sha256:a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14 https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz
+darwin-arm64 sha256:e7370c530d093f0e3091fb49a0251f541bfa2dcadc09f39acc78521e0f011c47 https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-macos-arm64.tar.gz
+linux-amd64 sha256:7e2749220beb2aa6cfdde777b71539bd6dfbbcaf6ad5ecf5c2fe19eeeabb2c6e https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-linux-x64.gz
+linux-amd64 sha256:c5729f72f4e1928b5a986237f6b9e0751471724734389c3d6110dab857a805a0 https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-linux-x86_64.tar.gz
+linux-amd64 sha256:e18f625c59096773a08eabc889e41a9b44a265478ca3ad36441b66f8216dde17 https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.xz
+linux-amd64 sha256:eb8f0373b712c82e328f85665d1db98ca3442c7e3a7bf6ba64bc9cbaaf94d5d5 https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-unknown-linux-gnu.tar.gz
+linux-arm64 sha256:1d72b6c0f94bed300f455af7a57c373b1b899cf6768c51176b336a200db5de31 https://nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.xz
+linux-arm64 sha256:2b7008f7f7dbf794b5d9e9a21422d629b4e46df98954b67eca1e0700c21f98b8 https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-linux-arm64.tar.gz
+linux-arm64 sha256:331d7d3e4a1c2f2faf54336f796c5b77f31befd57fab370b9eeec02b29c46e19 https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-unknown-linux-gnu.tar.gz
+linux-arm64 sha256:e6f441fac912f570d5acb20102207d72ed7dd45ce4f14db6396e1a72efbbb1e5 https://github.com/tree-sitter/tree-sitter/releases/download/v0.27.3/tree-sitter-linux-arm64.gz

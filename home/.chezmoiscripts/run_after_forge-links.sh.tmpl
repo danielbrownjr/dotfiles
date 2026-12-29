@@ -1,0 +1,15 @@
+{{- $repair := false -}}
+{{- range $link, $target := dict ".config/forge" "config" ".local/bin/forge" "forge" ".local/bin/forge-mux" "forge-mux" -}}
+  {{- $path := joinPath $.chezmoi.destDir $link -}}
+  {{- $info := lstat $path -}}
+  {{- $want := joinPath $.chezmoi.destDir "forge" $target -}}
+  {{- if or (not $info) (ne $info.type "symlink") (ne (output "readlink" $path | trimSuffix "\n") $want) -}}
+    {{- $repair = true -}}
+  {{- end -}}
+{{- end -}}
+{{ if $repair -}}
+#!/bin/sh
+set -eu
+export HOME="${CHEZMOI_DEST_DIR:?}"
+exec "$HOME/forge/links"
+{{ end -}}

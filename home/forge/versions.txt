@@ -1,0 +1,49 @@
+nvim NVIM v0.13.0
+lazygit commit=, build date=, build source='debian', version='0.57.0+ds1-1', os=linux, arch=amd64, git version=2.53.0
+/usr/bin/rg ripgrep 15.1.0
+fd fdfind 10.3.0
+fzf 0.67.0 (debian)
+git git version 2.53.0
+gcc gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+g++ g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+clangd Ubuntu clangd version 21.1.8 (6ubuntu1)
+clang-format Ubuntu clang-format version 21.1.8 (6ubuntu1)
+python3 Python 3.14.4
+rustc rustc 1.101.0 (4fe83d837 2026-12-22)
+cargo cargo 1.101.0 (6b5fa4792 2026-12-16)
+rust-analyzer rust-analyzer 1.101.0 (4fe83d8 2026-12-22)
+rustfmt rustfmt 1.12.0-stable (4fe83d837d 2026-12-22)
+node v24.24.0
+npm 11.21.3
+ShellCheck 0.11.0, unzip 6.0-29ubuntu1
+shfmt 3.12.0
+codex codex-cli 0.180.0
+tmux 3.6
+go version go1.26.8 linux/amd64
+golang.org/x/tools/gopls v0.25.0
+Delve Debugger
+Version: 1.28.0
+Build: $Id: dd89c875fe623dd10ac32e3ff5e63b615c4c1755 $
+Node packages
+├── bash-language-server@5.8.1
+├── corepack@0.37.0
+├── dockerfile-language-server-nodejs@0.15.0
+├── npm@11.21.3
+├── prettier@3.10.3
+├── pyright@1.1.414
+├── tree-sitter-cli@0.27.3
+├── typescript-language-server@6.1.0
+├── typescript@6.0.3
+├── vscode-langservers-extracted@4.10.0
+└── yaml-language-server@2.0.0
+
+debugpy==1.8.23
+ruff==0.17.8
+pkg:github/artempyanykh/marksman@2026-12-18
+pkg:github/johnnymorganz/stylua@v2.7.0
+pkg:github/vadimcn/vscode-lldb@v1.12.3
+pkg:github/tamasfe/taplo@0.10.0
+pkg:github/tree-sitter/tree-sitter@v0.27.3
+pkg:github/luals/lua-language-server@3.19.4
+pkg:github/mvdan/sh@v3.15.0
+LazyVim v16.1.0

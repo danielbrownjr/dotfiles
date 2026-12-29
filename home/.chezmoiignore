@@ -7,3 +7,45 @@
 !forge/agents/AGENTS.md
 !forge/agents/SARA.md
 !forge/shell.sh
+!.chezmoiscripts
+!.chezmoiscripts/forge-links.sh
+!forge/bin
+{{ if eq .chezmoi.os "linux" }}
+{{ if stat "/usr/bin/fdfind" }}
+!forge/bin/fd
+{{ end }}
+{{ if stat "/usr/bin/rg" }}
+!forge/bin/rg
+{{ end }}
+{{ end }}
+!forge/bin/ruff
+!forge/bin/tree-sitter
+!forge/config
+!forge/config/init.lua
+!forge/config/lazy-lock.json
+!forge/config/lazyvim.json
+!forge/config/stylua.toml
+!forge/config/lua
+!forge/config/lua/config
+!forge/config/lua/config/autocmds.lua
+!forge/config/lua/config/keymaps.lua
+!forge/config/lua/config/lazy.lua
+!forge/config/lua/config/options.lua
+!forge/config/lua/plugins
+!forge/config/lua/plugins/forge.lua
+!forge/env
+!forge/forge
+!forge/forge-mux
+!forge/install.sh
+!forge/links
+!forge/manifests
+!forge/manifests/debugpy.txt
+!forge/manifests/package-lock.json
+!forge/manifests/package.json
+!forge/manifests/plugins.txt
+!forge/manifests/provision.py
+!forge/manifests/releases.txt
+!forge/tmux.conf
+!forge/versions.txt
+!forge/manifests/extras.lua
+!forge/config/LICENSE

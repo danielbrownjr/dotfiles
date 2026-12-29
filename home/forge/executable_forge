@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+# shellcheck source=/dev/null
+. "$HOME/forge/env"
+[ -x "$F/$FORGE_NVIM/bin/nvim" ] || { echo "Run ~/forge/install.sh first" >&2; exit 1; }
+exec nvim "$@"

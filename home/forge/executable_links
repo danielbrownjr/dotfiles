@@ -1,0 +1,27 @@
+#!/bin/sh
+# Keep the three original absolute links. Never unlink a foreign entry.
+set -eu
+case ${1-on} in on|off) ;; *) echo 'Usage: links [on|off]' >&2; exit 2 ;; esac
+for dir in .local .local/bin .config forge; do
+  if [ -L "$HOME/$dir" ]; then echo "Review symlink: $dir" >&2; exit 1; fi
+done
+for phase in check apply; do
+  for name in .config/forge .local/bin/forge .local/bin/forge-mux; do
+    dst="$HOME/$name"
+    src="$HOME/forge/${name##*/}"
+    [ "$name" != .config/forge ] || src="$HOME/forge/config"
+    if [ -L "$dst" ]; then
+      [ "$(readlink "$dst")" = "$src" ] || { echo "Foreign link: $dst" >&2; exit 1; }
+      if [ "$phase" = apply ] && [ "${1-on}" = off ]; then unlink "$dst"; fi
+    elif [ -e "$dst" ]; then
+      echo "Occupied: $dst" >&2
+      exit 1
+    elif [ "${1-on}" = on ]; then
+      [ -e "$src" ] && [ ! -L "$src" ] || { echo "Check target: $src" >&2; exit 1; }
+      if [ "$phase" = apply ]; then
+        mkdir -p "$(dirname "$dst")"
+        ln -s "$src" "$dst"
+      fi
+    fi
+  done
+done
