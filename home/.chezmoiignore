@@ -1,0 +1,9 @@
+# Only explicit targets are managed. Keep host.lua, tools, private state,
+# archives, local agent settings and shell startup files outside this list.
+**
+!forge
+!forge/.gitconfig
+!forge/agents
+!forge/agents/AGENTS.md
+!forge/agents/SARA.md
+!forge/shell.sh

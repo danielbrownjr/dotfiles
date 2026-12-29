@@ -1,0 +1,22 @@
+# Optional interactive Bash or Zsh additions.
+alias ll='ls -alF'
+alias la='ls -A'
+forge_status() {
+  git status --short --branch && chezmoi status
+}
+forge_project() {
+  [ "$#" -eq 1 ] && [ -d "$1" ] || { echo 'Usage: forge_project DIR' >&2; return 2; }
+  [ -x "$HOME/.local/bin/forge" ] || { echo "Forge launcher missing" >&2; return 1; }
+  (CDPATH='' cd -- "$1" && "$HOME/.local/bin/forge" .)
+}
+{{ if eq .chezmoi.os "darwin" -}}
+{{ if eq .chezmoi.arch "arm64" -}}
+[ ! -d /opt/homebrew/bin ] || PATH="$PATH:/opt/homebrew/bin"
+{{ else if eq .chezmoi.arch "amd64" -}}
+[ ! -d /usr/local/bin ] || PATH="$PATH:/usr/local/bin"
+{{ end -}}
+{{ else if eq .chezmoi.os "linux" -}}
+if ! command -v fd >/dev/null && command -v fdfind >/dev/null; then
+  alias fd=fdfind
+fi
+{{ end -}}

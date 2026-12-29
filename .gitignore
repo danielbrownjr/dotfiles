@@ -1,0 +1,14 @@
+# Deny by default. Review both this list and home/.chezmoiignore before adding files.
+*
+!*/
+!/.gitignore
+!/.chezmoiroot
+!/README.md
+!/scripts/install-chezmoi.sh
+!/scripts/test-profile.sh
+!/home/.chezmoi.toml.tmpl
+!/home/.chezmoiignore
+!/home/forge/dot_gitconfig
+!/home/forge/private_agents/private_AGENTS.md
+!/home/forge/private_agents/private_SARA.md
+!/home/forge/shell.sh.tmpl
